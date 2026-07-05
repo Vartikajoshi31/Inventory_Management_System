@@ -1,0 +1,5 @@
+# Inventory Management System Dependencies
+# Python 3.8+ required
+
+# Chart visualization (optional - charts display if available)
+matplotlib>=3.5.0
